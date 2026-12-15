@@ -1,5 +1,7 @@
 # Abhishek Kumar Mishra — Resume website
 
+Brand wordmark: **AM AI Law**
+
 A lightweight, accessible, responsive resume site built with static HTML and CSS. No build step or package dependencies are required.
 
 ## Run locally
