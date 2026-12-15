@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 520" role="img" aria-labelledby="title desc">
+  <title id="title">Neeti Bharat DPDP dashboard illustration</title>
+  <desc id="desc">A stylised dashboard showing DPDP controls, policies and evidence</desc>
+  <rect width="820" height="520" fill="#e8eee4"/>
+  <rect x="22" y="22" width="776" height="476" rx="14" fill="#f9faf6" stroke="#cbd4c5"/>
+  <rect x="22" y="22" width="776" height="58" rx="14" fill="#17241f"/>
+  <rect x="22" y="66" width="776" height="14" fill="#17241f"/>
+  <circle cx="55" cy="51" r="7" fill="#c55d3b"/>
+  <text x="72" y="56" fill="#f5f2ea" font-family="Georgia,serif" font-size="18">Neeti Bharat</text>
+  <rect x="650" y="40" width="116" height="21" rx="10" fill="#dce5d8"/>
+  <text x="680" y="55" fill="#526350" font-family="Arial,sans-serif" font-size="10" font-weight="700">IN DEVELOPMENT</text>
+  <rect x="44" y="101" width="170" height="375" rx="8" fill="#edf1e9"/>
+  <rect x="60" y="124" width="138" height="32" rx="6" fill="#d8e1d3"/>
+  <text x="76" y="145" fill="#324139" font-family="Arial,sans-serif" font-size="11" font-weight="700">OVERVIEW</text>
+  <g fill="#738077" font-family="Arial,sans-serif" font-size="10">
+    <text x="76" y="184">Controls</text>
+    <text x="76" y="220">Policies</text>
+    <text x="76" y="256">Evidence</text>
+    <text x="76" y="292">Data rights</text>
+    <text x="76" y="328">Breach readiness</text>
+  </g>
+  <text x="238" y="125" fill="#24322b" font-family="Georgia,serif" font-size="22">DPDP readiness</text>
+  <text x="238" y="146" fill="#7a8178" font-family="Arial,sans-serif" font-size="10">Kestrel Pay · readiness overview</text>
+  <rect x="238" y="164" width="164" height="112" rx="8" fill="#fff" stroke="#d4d9d0"/>
+  <text x="258" y="190" fill="#7a8178" font-family="Arial,sans-serif" font-size="10">CONTROLS READY</text>
+  <text x="258" y="244" fill="#17241f" font-family="Georgia,serif" font-size="42">29</text>
+  <text x="321" y="244" fill="#7a8178" font-family="Arial,sans-serif" font-size="12">/ 35</text>
+  <rect x="258" y="256" width="124" height="6" rx="3" fill="#dfe5dc"/>
+  <rect x="258" y="256" width="103" height="6" rx="3" fill="#7f9879"/>
+  <rect x="416" y="164" width="164" height="112" rx="8" fill="#fff" stroke="#d4d9d0"/>
+  <text x="436" y="190" fill="#7a8178" font-family="Arial,sans-serif" font-size="10">POLICIES APPROVED</text>
+  <text x="436" y="244" fill="#17241f" font-family="Georgia,serif" font-size="42">17</text>
+  <text x="499" y="244" fill="#7a8178" font-family="Arial,sans-serif" font-size="12">/ 18</text>
+  <rect x="436" y="256" width="124" height="6" rx="3" fill="#dfe5dc"/>
+  <rect x="436" y="256" width="117" height="6" rx="3" fill="#c55d3b"/>
+  <rect x="594" y="164" width="176" height="112" rx="8" fill="#fff" stroke="#d4d9d0"/>
+  <text x="614" y="190" fill="#7a8178" font-family="Arial,sans-serif" font-size="10">EVIDENCE IN</text>
+  <text x="614" y="244" fill="#17241f" font-family="Georgia,serif" font-size="42">88</text>
+  <text x="675" y="244" fill="#7a8178" font-family="Arial,sans-serif" font-size="12">/ 90</text>
+  <rect x="614" y="256" width="136" height="6" rx="3" fill="#dfe5dc"/>
+  <rect x="614" y="256" width="133" height="6" rx="3" fill="#879981"/>
+  <rect x="238" y="296" width="532" height="180" rx="8" fill="#fff" stroke="#d4d9d0"/>
+  <text x="258" y="324" fill="#24322b" font-family="Georgia,serif" font-size="16">Recent controls</text>
+  <g font-family="Arial,sans-serif" font-size="10">
+    <rect x="258" y="342" width="492" height="35" rx="5" fill="#f2f4ee"/>
+    <circle cx="273" cy="359" r="5" fill="#7f9879"/>
+    <text x="289" y="363" fill="#526350">Encryption and access controls</text>
+    <text x="676" y="363" fill="#526350">Approved</text>
+    <rect x="258" y="385" width="492" height="35" rx="5" fill="#f2f4ee"/>
+    <circle cx="273" cy="402" r="5" fill="#c55d3b"/>
+    <text x="289" y="406" fill="#526350">Log integrity and review</text>
+    <text x="677" y="406" fill="#526350">In progress</text>
+    <rect x="258" y="428" width="492" height="35" rx="5" fill="#f2f4ee"/>
+    <circle cx="273" cy="445" r="5" fill="#879981"/>
+    <text x="289" y="449" fill="#526350">Grievance contact</text>
+    <text x="701" y="449" fill="#526350">Done</text>
+  </g>
+</svg>
